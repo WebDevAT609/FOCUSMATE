@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+body{
+    background-color:blueviolet;
+    overflow: hidden;
+}
+
+/* HTML: <div class="loader"></div> */
+.loader {
+  width: fit-content;
+  font-size: 80px;
+  font-family: cursive;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #0000;
+  -webkit-text-stroke: 1px #000;
+  background:
+    radial-gradient(0.71em at 50% 1em,#000 99%,#0000 101%) calc(50% - 1em) 1em/2em 200% repeat-x text,
+    radial-gradient(0.71em at 50% -0.5em,#0000 99%,#000 101%) 50% 1.5em/2em 200% repeat-x text;
+  animation: 
+    l10-0 .8s linear infinite alternate,
+    l10-1  4s linear infinite;
+    position: absolute;
+    top: 40%;
+    left: 35%;
+
+}
+.loader:before {
+  content: "FOCUSMATE";
+}
+@keyframes l10-0 {
+  to {background-position-x: 50%,calc(50% + 1em)}
+}
+@keyframes l10-1 {
+  to {background-position-y: -.5em,0}
+}
+
+header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+    font-family: cursive;
+    color:#fff;
+}
+.nav {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+}
+
+.nav a{
+    text-decoration: none;
+    color: white;
+    margin: 0px 20px;
+    font-size: 25px;
+    font-weight: bold;
+
+}
+.nav  a:hover{
+    text-decoration: underline;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+    background-color:aliceblue;
+    height:90vh;
+    border-radius: 100% 0% 0% 0% ;
+    box-shadow: 0 0 50px 0 white;
+}
+
+.content h1{
+    font-size: 80px;
+    text-align: center;
+    margin: 30px 0px;
+    margin-left: 40%;
+}
+button{
+    font-size: 30px;
+    padding: 5px 20px;
+    border-radius: 10px;
+    margin: 50px 0;
+    cursor: pointer;
+    background-color: blueviolet;
+    border: none;
+    box-shadow: 0 0 10px 0 rgb(145, 54, 229);
+    color: white;
+    font-family: cursive;
+}
+p{
+    font-size: 20px;
+    font-family: cursive;
+    margin: 30px 0;
+    text-align: left;
+    margin-right: 40%;
+    margin-top: 5%;
+}
+
+img{
+    width: 20px;
+}
+#img1{
+position: absolute;
+left: 80%;
+top: 50%;
+opacity: 0.2;
+width: 50px;
+}
+#img2{
+position: absolute;
+left: 10%;
+top: 80%;
+opacity: 0.2;
+width: 50px;
+}
+#img3{
+position: absolute;
+left: 60%;
+top: 25%;
+opacity: 0.2;
+width: 50px;
+}
+#img4{
+position: absolute;
+left: 5%;
+top: 25%;
+opacity: 0.2;
+width: 50px;
+}
+#img5{
+position: absolute;
+left: 20%;
+top: 10%;
+opacity: 0.2;
+width: 50px;
+}
+
+@media only screen and (max-width:650px){
+
+}
